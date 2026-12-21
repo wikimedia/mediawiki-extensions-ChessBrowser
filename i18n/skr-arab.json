@@ -1,10 +1,16 @@
 {
 	"@metadata": {
 		"authors": [
-			"Saraiki"
+			"Saraiki",
+			"Tauqeerkhansurani"
 		]
 	},
+	"chessbrowser-desc": "شطرنج کھیݙ دی علامت کوں باہمی عمل آلا بݨاوݨ کیتے pgn ٹیگ شامل کریندا ہے۔",
+	"chessbrowser-invalid-message": "متعین PGN غلط ہے",
+	"chessbrowser-invalid-category": "غلط PGN متعین کیتے ڳئے صفحے",
+	"chessbrowser-invalid-category-desc": "صفحے تے PGN ٹیگ وچ ہک غلط کھیݙ شامل ہے",
 	"chessbrowser-expand-button": "ودھاؤ",
+	"chessbrowser-game-detail": "کھیݙ تفصیل",
 	"chessbrowser-event-label": "ایونٹ",
 	"chessbrowser-site-label": "سائٹ",
 	"chessbrowser-date-label": "تریخ",
@@ -12,6 +18,39 @@
 	"chessbrowser-white-label": "بگّا",
 	"chessbrowser-black-label": "کالا",
 	"chessbrowser-result-label": "نتیجہ",
+	"chessbrowser-notations-label": "PGN علامت وچ بیان کیتے ڳئے شطرنج چال۔ بورڈ دی اوں مقام تے بدلݨ کیتے ہک بٹن تے کلک کرو۔",
+	"chessbrowser-beginning-of-game": "پہلی چال تے ونڄو",
+	"chessbrowser-previous-move": "پچھلی چال",
 	"chessbrowser-slow-autoplay": "مٹھا",
-	"chessbrowser-fast-autoplay": "تکھیرا"
+	"chessbrowser-play-pause-button": "چلاؤ/روکو",
+	"chessbrowser-fast-autoplay": "تکھیرا",
+	"chessbrowser-next-move": "اڳلی چال",
+	"chessbrowser-end-of-game": "آخری چال تے ونڄو",
+	"chessbrowser-flip-board": "بورڈ نظریہ الٹاؤ",
+	"chessbrowser-no-javascript": "ایں صفحے تے JavaScript فعال کائنی۔ کھیݙ کوں باہمی عمل نال ݙیکھݨ کیتے مہربانی کر کے JavaScript فعال کرو۔",
+	"chessbrowser-boardstate-initial": "بورڈ دی ابتدائی حالت۔",
+	"chessbrowser-boardstate-final": "بورڈ دی آخری حالت۔",
+	"chessbrowser-boardstate-check": "شہ۔",
+	"chessbrowser-boardstate-checkmate": "مات۔",
+	"chessbrowser-castling-queenside": "وزیر پاسے قلعہ بندی۔",
+	"chessbrowser-castling-kingside": "بادشاہ پاسے قلعہ بندی۔",
+	"chessbrowser-piece-white-king": "چٹا بادشاہ",
+	"chessbrowser-piece-white-queen": "چٹا وزیر",
+	"chessbrowser-piece-white-bishop": "چٹا فیلا",
+	"chessbrowser-piece-white-knight": "چٹا گھوڑا",
+	"chessbrowser-piece-white-rook": "چٹا رخ",
+	"chessbrowser-piece-white-pawn": "چٹا پیادہ",
+	"chessbrowser-piece-black-king": "کالا بادشاہ",
+	"chessbrowser-piece-black-queen": "کالا وزیر",
+	"chessbrowser-piece-black-bishop": "کالا فیلا",
+	"chessbrowser-piece-black-knight": "کالا گھوڑا",
+	"chessbrowser-piece-black-rook": "کالا رخ",
+	"chessbrowser-piece-black-pawn": "کالا پیادہ",
+	"chessbrowser-move": "$1 $2 $3 تے ویندا ہے۔",
+	"chessbrowser-capture": "$1 $2 $3 کوں پکڑیندا ہے۔",
+	"chessbrowser-promote": "$1 تے ترقی ݙیندا ہے۔",
+	"chessbrowser-black-moves": "کالا:",
+	"chessbrowser-white-moves": "چٹا:",
+	"chessbrowser-chessboard-label": "شطرنج بورڈ",
+	"chessbrowser-empty-square": "خالی خانہ، $1"
 }
